@@ -10,7 +10,7 @@ allprojects {
 ```
 ### 2、添加
 ```gradle
-implementation 'com.github.summersrest:SimpleAdapter:v1.0.1'
+implementation 'com.github.summersrest:SimpleAdapter:v1.0.2'
 ```
 ## 2. 使用
 ### 1、单布局使用
