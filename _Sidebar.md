@@ -7,7 +7,7 @@
 ## [修改配置文件](https://github.com/summersrest/androidFrame/wiki/修改配置文件)
 * [1、配置运行环境](https://github.com/summersrest/androidFrame/wiki/修改配置文件#1配置运行环境)
 * [2、修改工程配置](https://github.com/summersrest/androidFrame/wiki/修改配置文件#2修改工程配置)
-## [现在开始](https://github.com/summersrest/androidFrame/wiki/正式开始)
+## [现在开始](https://github.com/summersrest/androidFrame/wiki/现在开始)
 ### [1、基类](https://github.com/summersrest/androidFrame/wiki/基类)
  * [BaseActivity](https://github.com/summersrest/androidFrame/wiki/基类#baseactivity)
  * [BaseFragment](https://github.com/summersrest/androidFrame/wiki/基类#basefragment)
