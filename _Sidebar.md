@@ -38,7 +38,7 @@
  * [每隔millisecond毫秒执行next操作](https://github.com/summersrest/androidFrame/wiki/定时器#每隔millisecond毫秒执行next操作)
  * [取消定时操作](https://github.com/summersrest/androidFrame/wiki/定时器#取消定时操作)
 ### [8、危险权限申请](https://github.com/summersrest/androidFrame/wiki/危险权限申请)
- * [使用示例](https://github.com/summersrest/androidFrame/wiki/%E5%8D%B1%E9%99%A9%E6%9D%83%E9%99%90%E7%94%B3%E8%AF%B7#1-%E7%A4%BA%E4%BE%8B)
+ * [使用示例](https://github.com/summersrest/androidFrame/wiki/危险权限申请#1-示例)
 ### [9、偏好存储](https://github.com/summersrest/androidFrame/wiki/偏好存储)
  * [存](https://github.com/summersrest/androidFrame/wiki/偏好存储#存)
  * [取](https://github.com/summersrest/androidFrame/wiki/偏好存储#取)
